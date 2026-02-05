@@ -1,4 +1,7 @@
 *{margin : 0 ; padding: 0;}
+:root {
+    --main-color: #0066ff;
+}
 body {
     height : 100vh;
     background : linear-gradient(to left ,#0a0a0a,#363636);
@@ -17,7 +20,7 @@ body::after {
     content: '';
     width: 100%;
     height : 100%;
-    background-color: #0066ff;
+    background-color: var(--main-color);
     position: absolute;
     clip-path: circle(40% at right 72%);
     z-index: -1;
@@ -48,9 +51,10 @@ nav ul li a{
     font-size : 18px;
     letter-spacing: 2px;
     font-weight: 500;
+    transition: 0.3s;
 }
 nav ul li a:hover {
-    color :#0066ff
+    color :var(--main-color)
 }
 .content {
     display: flex;
